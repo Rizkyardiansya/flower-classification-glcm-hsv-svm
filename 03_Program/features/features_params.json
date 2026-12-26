@@ -1,0 +1,72 @@
+{
+  "dataset_fingerprint": "169f740d42c8d09b380e35ca73f84d19e32cd737",
+  "feature_params": {
+    "classes": [
+      "daisy",
+      "rose",
+      "sunflower",
+      "tulip"
+    ],
+    "img_size": [
+      256,
+      256
+    ],
+    "glcm_levels": 32,
+    "glcm_distances": [
+      1,
+      2
+    ],
+    "glcm_far": [
+      4,
+      8
+    ],
+    "angles": [
+      0,
+      45,
+      90,
+      135
+    ],
+    "props": [
+      "contrast",
+      "correlation",
+      "energy",
+      "homogeneity"
+    ],
+    "center_frac": 0.5,
+    "chroma": [
+      0.2,
+      0.2,
+      0.7
+    ],
+    "hsv_bins": {
+      "h": 32,
+      "s": 8,
+      "v": 8
+    },
+    "center_bins": {
+      "h": 16,
+      "s": 4,
+      "v": 4
+    },
+    "hs_joint": [
+      8,
+      4
+    ],
+    "n_features": 267
+  },
+  "jumlah_per_kelas": {
+    "daisy": 701,
+    "rose": 743,
+    "sunflower": 670,
+    "tulip": 911
+  },
+  "library_versions": {
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.6.1",
+    "scikit-image": "0.25.2",
+    "Pillow": "13.0.0",
+    "python": "3.13.18"
+  },
+  "timestamp": "2026-12-12T14:25:10.507324"
+}

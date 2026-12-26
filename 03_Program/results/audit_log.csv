@@ -1,0 +1,11 @@
+path,alasan,aksi
+/content/dataset_local/rose/15922772266_1167a06620.jpg,"duplikat lintas kelas ['rose', 'tulip']",skip
+/content/dataset_local/tulip/15922772266_1167a06620.jpg,"duplikat lintas kelas ['rose', 'tulip']",skip
+/content/dataset_local/rose/17104364030_ee31ee279b_n.jpg,"duplikat lintas kelas ['rose', 'tulip']",skip
+/content/dataset_local/tulip/17104364030_ee31ee279b_n.jpg,"duplikat lintas kelas ['rose', 'tulip']",skip
+/content/dataset_local/rose/17291451621_0e39f08b9e_n.jpg,"duplikat lintas kelas ['rose', 'tulip']",skip
+/content/dataset_local/tulip/17291451621_0e39f08b9e_n.jpg,"duplikat lintas kelas ['rose', 'tulip']",skip
+/content/dataset_local/rose/17291930305_79deae6a90_n.jpg,"duplikat lintas kelas ['rose', 'tulip']",skip
+/content/dataset_local/tulip/17291930305_79deae6a90_n.jpg,"duplikat lintas kelas ['rose', 'tulip']",skip
+/content/dataset_local/sunflower/15066430311_fb57fa92b0_m.jpg,duplikat MD5 dari /content/dataset_local/sunflower/14889392928_9742aed45b_m.jpg,skip
+/content/dataset_local/sunflower/15072973261_73e2912ef2_n.jpg,duplikat MD5 dari /content/dataset_local/sunflower/15069459615_7e0fd61914_n.jpg,skip
