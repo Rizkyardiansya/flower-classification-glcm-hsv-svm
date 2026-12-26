@@ -1,0 +1,4 @@
+varian,cv_f1_macro,test_accuracy,test_macro_f1
+GLCM saja (152 fitur),0.7301,0.7702,0.7717
+HSV saja (115 fitur),0.7109,0.7587,0.7637
+GLCM + HSV (267 fitur),0.7928,0.8182,0.8208
